@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Link</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end; /* Pushes content to the bottom baseline */
+            align-items: center;       /* Centers content horizontally */
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+        }
+
+        .baseline-container {
+            text-align: center;
+            padding-bottom: 20px; /* Space from the very bottom edge */
+        }
+
+        .arrow {
+            font-size: 2.5rem;
+            color: #fe2c55; /* TikTok brand red/pink */
+            margin-bottom: 8px;
+            animation: bounce 1.5s infinite;
+        }
+
+        .tiktok-link {
+            font-size: 1.1rem;
+            color: #000000;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 16px;
+            border: 2px solid #000000;
+            border-radius: 6px;
+            display: inline-block;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .tiktok-link:hover {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        /* Simple bounce animation to draw attention */
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-8px);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="baseline-container">
+        <div class="arrow">↓</div>
+        <a href="https://www.tiktok.com/d/1/ZT95fp6xMRxRh-t935t/" class="tiktok-link" target="_blank" rel="noopener noreferrer">
+            https://www.tiktok.com/d/1/ZT95fp6xMRxRh-t935t/
+        </a>
+    </div>
+
+</body>
+</html>
